@@ -4,7 +4,7 @@ I recommend you to create a second bot account on twitter.(Just in case if the a
 
 # Create Bot
 
-### 1. Once you are registered on the developers page click the Create Project button in the dashboard
+### 1. Open your dashboard and click on `+ Create Project`
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/1.png)
 
@@ -12,7 +12,7 @@ I recommend you to create a second bot account on twitter.(Just in case if the a
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/2.png)
 
-### 3. Choose "Making a bot"
+### 3. Choose `Making a bot`
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/3.png)
 
@@ -20,7 +20,7 @@ I recommend you to create a second bot account on twitter.(Just in case if the a
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/4.png)
 
-### 5. Choose your environment (i recommend Production)
+### 5. Choose your desired environment
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/5.png)
 
@@ -46,9 +46,11 @@ Bareat Token => barear_token
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/8.png)
 
-### 2. Choose OAuth2.0, Type of app and insert your Callback and website url
+### 2. Setup permission
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/9.png)
+
+Make sure you have OAuth2.0 and OAuth1.0a enabled, and set the App permission to `Read and write` or `Read and write and Direct message`
 
 The Callback URI and Website URL can be whatever you want.
 
