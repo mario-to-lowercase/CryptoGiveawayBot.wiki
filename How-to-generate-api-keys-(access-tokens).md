@@ -1,4 +1,6 @@
-To generate your api keys you need to head over to [Twitter Developer Portal](https://developer.twitter.com/en/portal/dashboard)
+To generate api keys you need to have a twitter app.
+
+a guide to create one can be found [HERE](https://github.com/CryptoFoxDev/CryptoGiveawayBot/wiki/How-to-create-a-twitter-app)
 
 # Generate Access tokens
 
@@ -27,3 +29,5 @@ It wont affect the bot
 ### 5. Save you access tokens to credentials.py
 
 ![](https://raw.githubusercontent.com/CryptoFoxDev/CryptoGiveawayBot/master/wiki/12.png)
+
+Save your keys to `credentials.py`
